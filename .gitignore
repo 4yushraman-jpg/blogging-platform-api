@@ -1,0 +1,25 @@
+# --- Security (CRITICAL) ---
+# Never push your database or secrets!
+*.db
+*.db-journal
+*.sqlite
+.env
+
+# --- Go Binaries ---
+# Ignore the executable files created when you run 'go build'
+*.exe
+*.exe~
+*.dll
+*.so
+*.dylib
+blogging-platform  # Mac/Linux binary name
+test               # Common test binary name
+
+# --- Editor/IDE Settings ---
+.vscode/
+.idea/
+*.swp
+
+# --- OS Specific ---
+.DS_Store     # Mac
+Thumbs.db     # Windows
